@@ -86,3 +86,24 @@ font-family: "Montserrat", sans-serif;
         text-align: center;
     }
 }
+
+@media all and (max-width:1085px){
+    .films-row{
+        padding : 2%;
+    }
+
+    .films-listes{
+        width: 50%;
+    }
+
+}
+
+@media all and (max-width:600px){
+        .films-listes{
+        width: 105%;
+    }
+        .films-row{
+        padding : 2%;
+    }
+
+}
