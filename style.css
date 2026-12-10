@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+body {
+    background-color: black;
+    margin: 0;
+}
+
+.site-header{
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    #logo-header{
+        width: 20%;
+    }
+}
+
+h1{
+font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 190;
+  font-size: 2.5em;
+  color: white;
+  text-align: center;
+}
+
+.films-row{
+    display: flex;
+    flex-direction: row;
+    flex-wrap : wrap;
+    color : white;
+    justify-content: center;
+    padding : 4%;
+    align-items: end;
+
+}
+
+.listfilms-card{
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: column;
+    margin : 6%;
+    width: 70%;
+    img{
+        width : 100%;
+    }
+    .listefilms-cards__bottom-text{
+        background-color: white;
+        color: black;
+        font-family: "Open Sans", sans-serif;
+        font-weight: 500;
+        font-style: normal;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+}
