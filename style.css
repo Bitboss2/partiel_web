@@ -51,12 +51,25 @@ font-family: "Montserrat", sans-serif;
         font-style: normal;
         font-size: 1.5rem;
         text-align: center;
+        transition: all 3s;
     }
 }
 
 .films-listes{
     display: flex;
     justify-content: center;
+    transition: all 0.25s;
+}
+
+.listfilms-card:hover{
+    img{opacity: 0.5;}
+    border: solid 1px white;
+}
+
+.listefilms-cards__bottom-text:hover{
+    color: black;
+    background-color: white;
+
 }
 
 .laureats{
